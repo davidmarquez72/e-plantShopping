@@ -1,7 +1,7 @@
-import React from 'react';
-import { useSelector, useDispatch } from 'react-redux';
-import { removeItem, updateQuantity } from './CartSlice';
-import './CartItem.css';
+import React from "react";
+import { useSelector, useDispatch } from "react-redux";
+import { removeItem, updateQuantity } from "./CartSlice";
+import "./CartItem.css";
 
 const CartItem = ({ onContinueShopping }) => {
     const cart = useSelector(state => state.cart.items);
@@ -28,8 +28,6 @@ const CartItem = ({ onContinueShopping }) => {
         e.preventDefault();
         onContinueShopping(e);
     };
-
-
 
     const handleIncrement = (item) => {
         dispatch(
