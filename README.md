@@ -1,4 +1,3 @@
 # coding-project-template
-e-plantShopping
-
-https://github.com/davidmarquez72/finalreact
+nombre proyecto: e-plantShopping
+repositorio: https://github.com/davidmarquez72/e-plantShopping/blob/main/README.md
